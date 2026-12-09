@@ -18,7 +18,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 st.set_page_config(page_title="SourceMind AI", page_icon="🧠", layout="wide")
 DB_PATH = os.environ.get("SOURCEMIND_DB", "sourcemind.db")
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 # ------------------------------------------------------------------ database
 @st.cache_resource
